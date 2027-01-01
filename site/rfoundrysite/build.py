@@ -374,8 +374,26 @@ class Site:
 			b["frame_geometry"] = img["geometry"]
 			b["render"] = img
 			b["look_renders"] = {lk["id"]: device.render(b, lk["name"], lk["id"]) for lk in b["looks"]}
-		with open(os.path.join(self.out, "static", "img", "social.png"), "wb") as f:
-			f.write(social.png(social.card(self.boards)))
+		from PIL import Image, ImageDraw
+		card = Image.new("RGB", (1200, 630), (4, 7, 13))
+		draw = ImageDraw.Draw(card)
+		draw.rectangle([0, 0, 1200, 10], fill=(0, 229, 255))
+		draw.rounded_rectangle([36, 42, 1164, 588], radius=24, fill=(10, 17, 30), outline=(26, 43, 70), width=2)
+		draw.rounded_rectangle([76, 84, 430, 120], radius=18, fill=(8, 37, 54), outline=(0, 229, 255), width=1)
+		draw.text((96, 95), "NOAA SAME / EAS & FM RECEIVER OS", fill=(0, 229, 255))
+		draw.text((76, 150), "WX-32 v1.3", fill=(240, 246, 255))
+		draw.text((76, 210), "Baofeng DM-32UV Dedicated Weather Radio Firmware", fill=(0, 229, 255))
+		draw.text((76, 270), "520.83 Baud NWR-SAME & 1050 Hz Tone Decoder", fill=(180, 200, 225))
+		draw.text((76, 312), "WR-120 Voice EQ + Bass-Boosted 87.5-108 MHz FM", fill=(180, 200, 225))
+		draw.text((76, 354), "6-County FIPS Watchlist & Best WX Channel Finder", fill=(180, 200, 225))
+		draw.text((76, 396), "Zero-Transmit Hardware Lock + WebSerial USB Flasher", fill=(180, 200, 225))
+		draw.text((76, 495), "roplaywx.github.io/WX-32", fill=(142, 165, 198))
+		shot_path = repo.path("site", "static", "img", "wx32", "home.png")
+		if os.path.exists(shot_path):
+			sh = Image.open(shot_path).convert("RGB").resize((330, 440), Image.NEAREST)
+			draw.rounded_rectangle([780, 82, 1134, 546], radius=18, fill=(5, 8, 15), outline=(50, 71, 110), width=2)
+			card.paste(sh, (792, 94))
+		card.save(os.path.join(self.out, "static", "img", "social.png"), "PNG")
 		self.tool = toolzip.write(os.path.join(self.out, "downloads"))
 		data = self.json_data()
 		for name, obj in data.items():
@@ -864,6 +882,7 @@ class Site:
 			sections.append(self.tpl.partial("docs_section", {
 				"title": self.t(lang, "docs.section." + sec), "blurb": self.t(lang, "docs.blurb." + sec),
 				"links": links}, lang))
+		return
 		self.page(lang, "docs/index.html", self.t(lang, "docs.title"),
 			  self.tpl.render("docs_index", {"sections": "".join(sections)}, lang), "docs", nav="docs")
 		for sec in docsmod.SECTIONS:
