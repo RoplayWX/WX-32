@@ -1,59 +1,88 @@
-<div class="wx32-page">
-  <section class="wx32-hero">
+<div class="wx32-console">
+  <div class="wx32-ticker">
+    <div class="wx32-ticker-inner">
+      <span><span class="wx32-pulse"></span>WX-32 v1.3 LIVE</span>
+      <span>•</span>
+      <span>NWR-SAME 520.83 BAUD AFSK + 1050 HZ TONE DECODER</span>
+      <span>•</span>
+      <span>NOAA 162.400 - 162.550 MHZ + BASS-BOOSTED 87.5 - 108 MHZ FM</span>
+      <span>•</span>
+      <span>6-COUNTY FIPS WATCHLIST • 10-ALERT HISTORY • STRICT RECEIVE-ONLY (0 W TX)</span>
+    </div>
+  </div>
+
+  <div class="wx32-console-grid">
     <div>
-      <div class="wx32-pill">Dedicated NOAA SAME / EAS &amp; FM Receiver OS</div>
-      <h1>WX-32 for the<br><span>Baofeng DM-32UV</span></h1>
-      <p class="wx32-lead">
-        Transform your Baofeng DM-32UV into a dedicated, zero-transmit NOAA Weather Radio (NWR-SAME) and Broadcast FM receiver, complete with WR-120 audio equalization, 6-county FIPS alert filtering, and one-click browser flashing.
+      <div class="wx32-live-pill"><span class="wx32-pulse"></span>Dedicated Weather &amp; FM Firmware for Baofeng DM-32UV</div>
+      <div class="wx32-kicker">NOAA SAME / EAS RECEIVER OS</div>
+      <h1 class="wx32-hero-h1">WX-32 for the<br><span>Baofeng DM-32UV</span></h1>
+      <p class="wx32-hero-sub">
+        Turn your Baofeng DM-32UV into a dedicated, zero-transmit NOAA Weather Radio (NWR-SAME) and Broadcast FM receiver, complete with WR-120 audio equalization, 6-county FIPS alert filtering, and one-click WebSerial browser flashing.
       </p>
-      <div class="wx32-actions">
+      <div class="wx32-cta-row">
         <a class="wx32-btn-flash" href="{{root}}flash/index.html">Launch WebSerial Flasher &rarr;</a>
         <a class="wx32-btn-ghost" href="https://github.com" target="_blank" rel="noopener">View GitHub Repository</a>
       </div>
-      <div class="wx32-stats">
-        <div class="wx32-stat"><strong>520.83 Bd</strong><span>NWR-SAME AFSK Decoder</span></div>
-        <div class="wx32-stat"><strong>1050 Hz</strong><span>Warning Tone Fallback</span></div>
-        <div class="wx32-stat"><strong>6 FIPS</strong><span>County / Marine Watchlist</span></div>
-        <div class="wx32-stat"><strong>0 W TX</strong><span>Strict Receive-Only Lock</span></div>
+
+      <div class="wx32-keypad-grid">
+        <div class="wx32-key-item"><span class="wx32-keycap">0</span><span>Toggle NOAA Weather Radio &amp; Broadcast FM</span></div>
+        <div class="wx32-key-item"><span class="wx32-keycap">*</span><span>Toggle Red Night-Vision Display Mode</span></div>
+        <div class="wx32-key-item"><span class="wx32-keycap">#</span><span>Dismiss Alert Banner / Best WX Finder</span></div>
+        <div class="wx32-key-item"><span class="wx32-keycap">1-4</span><span>Preview Warning, Watch, Advisory &amp; Test Sirens</span></div>
       </div>
     </div>
 
-    <div class="wx32-device-stage">
-      <div class="wx32-radio-shell">
-        <img src="{{root}}static/img/wx32/home.png" alt="WX-32 NOAA Weather Monitor Home Screen">
-        <div class="wx32-radio-badge">LIVE HARDWARE CAPTURE · 240×320</div>
+    <div class="wx32-stage">
+      <div class="wx32-chassis">
+        <div class="wx32-chassis-bar">
+          <div style="display:flex;align-items:center;gap:0.5rem;">
+            <span class="wx32-status-led"></span>
+            <span>BAOFENG DM-32UV</span>
+          </div>
+          <span class="wx32-status-readout" id="wx32-lcd-label">WX MONITOR HOME</span>
+        </div>
+        <div class="wx32-lcd">
+          <img id="wx32-lcd-img" src="{{root}}static/img/wx32/home.png" alt="WX-32 DM-32UV Display">
+        </div>
+        <div class="wx32-sim-row">
+          <button class="wx32-sim-btn active" type="button" onclick="wx32SetLcd(this, '{{root}}static/img/wx32/home.png', 'WX MONITOR HOME')">Home</button>
+          <button class="wx32-sim-btn" type="button" onclick="wx32SetLcd(this, '{{root}}static/img/wx32/alert_warning.png', 'EAS WARNING')">Warning</button>
+          <button class="wx32-sim-btn" type="button" onclick="wx32SetLcd(this, '{{root}}static/img/wx32/alert_watch.png', 'EAS WATCH')">Watch</button>
+          <button class="wx32-sim-btn" type="button" onclick="wx32SetLcd(this, '{{root}}static/img/wx32/bcast_fm.png', 'BROADCAST FM')">FM Mode</button>
+          <button class="wx32-sim-btn" type="button" onclick="wx32SetLcd(this, '{{root}}static/img/wx32/night_mode.png', 'NIGHT VISION')">Night</button>
+        </div>
       </div>
     </div>
-  </section>
+  </div>
 
-  <section class="wx32-section">
-    <div class="wx32-section-head">
+  <section class="wx32-deck">
+    <div class="wx32-deck-head">
       <h2>Engineered for Severe Weather &amp; Daily Listening</h2>
-      <p>Every subsystem of the DM-32UV is tuned for fast alert decoding, clear voice audio, and effortless front-panel control.</p>
+      <p>Built from the ground up for rapid NWR-SAME decoding, clear VHF voice audio, and intuitive front-panel operation.</p>
     </div>
 
     <div class="wx32-bento">
-      <div class="wx32-bento-card wx32-span-7">
+      <div class="wx32-bento-card" style="grid-column:span 7;">
         <span class="wx32-tag">SAME / EAS Decoding</span>
         <h3>Real-Time 520.83 Baud AFSK &amp; 1050 Hz Detection</h3>
         <p>Decodes NWR-SAME headers directly from FD6818 discriminator audio across all 7 NOAA channels (162.400 to 162.550 MHz), resolves U.S. county and marine FIPS codes on-device, tracks expiration countdowns, and clears automatically on End-of-Message (NNNN).</p>
       </div>
-      <div class="wx32-bento-card wx32-span-5">
+      <div class="wx32-bento-card" style="grid-column:span 5;">
         <span class="wx32-tag">Audio &amp; Broadcast FM</span>
         <h3>WR-120 EQ &amp; Bass-Boosted FM</h3>
         <p>Custom VHF voice-clarity equalization modeled after classic desktop weather radios, paired with rich 87.5 to 108 MHz Broadcast FM reception and silent background NOAA Dual-Watch break-in.</p>
       </div>
-      <div class="wx32-bento-card wx32-span-4">
+      <div class="wx32-bento-card" style="grid-column:span 4;">
         <span class="wx32-tag">Watchlist &amp; Logs</span>
         <h3>6-County FIPS Filter &amp; 10-Alert History</h3>
         <p>Monitor nationwide (ALL U.S.) or filter up to 6 specific county and marine FIPS codes, with persistent 10-alert history and per-county alert tallies.</p>
       </div>
-      <div class="wx32-bento-card wx32-span-4">
+      <div class="wx32-bento-card" style="grid-column:span 4;">
         <span class="wx32-tag">RF Diagnostics</span>
         <h3>Best WX Signal Finder</h3>
         <p>One-touch 7-channel sweep ranks local NWS transmitters by calibrated dBm and signal quality, backed by a live -100 to -80 dBm signal bar meter.</p>
       </div>
-      <div class="wx32-bento-card wx32-span-4">
+      <div class="wx32-bento-card" style="grid-column:span 4;">
         <span class="wx32-tag">Field Ready</span>
         <h3>Night-Vision Mode &amp; Zero-TX Safety</h3>
         <p>Toggle red-on-black night-vision mode with a single keypress (*), customize alert sirens, and operate with all RF transmit paths locked out.</p>
@@ -61,10 +90,10 @@
     </div>
   </section>
 
-  <section class="wx32-section">
-    <div class="wx32-section-head">
+  <section class="wx32-deck">
+    <div class="wx32-deck-head">
       <h2>On the Radio</h2>
-      <p>Real screenshots captured directly from WX-32 v1.3 running on a Baofeng DM-32UV.</p>
+      <p>Real hardware screenshots captured directly from WX-32 v1.3 running on a Baofeng DM-32UV.</p>
     </div>
 
     <div class="wx32-gallery">
@@ -83,3 +112,12 @@
     </div>
   </section>
 </div>
+
+<script>
+function wx32SetLcd(btn, src, label) {
+  document.getElementById('wx32-lcd-img').src = src;
+  document.getElementById('wx32-lcd-label').textContent = label;
+  document.querySelectorAll('.wx32-sim-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
+</script>
