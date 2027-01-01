@@ -50,7 +50,7 @@ BENCH_ONLY = {"Bench"}
 # the production address: link previews need absolute URLs (og:url, og:image)
 SITE_URL = "https://radiofoundry.org/"
 # where users help each other: the footer and every failure message link them, next to the GitHub issues
-DISCORD_URL = "https://discord.gg/V5qZWtJwXk"
+DISCORD_URL = "https://discord.gg/npz2ArYmPp"
 COMMUNITY_URL = "https://www.facebook.com/groups/radiofoundry/"
 BOARD_ORDER = {"supported": 0, "testing": 1, "in_progress": 2, "planned": 3}
 # a radio page's documentation links (board.toml [docs]), in this order
