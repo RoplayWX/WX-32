@@ -261,7 +261,7 @@ class Site:
 		       "repo": self.repo_url, "community": COMMUNITY_URL, "discord": DISCORD_URL, "nav_current": nav,
 		       "url": SITE_URL + (full[:-len("index.html")] if full.endswith("index.html") else full),
 		       "og_image": "https://roplaywx.github.io/WX-32/static/img/wx32-social.png?v=1.3",
-		       "og_width": 1200, "og_height": 630
+		       "og_width": 1200, "og_height": 630}
 		ctx["nav"] = self.nav(lang, ctx["home"], nav)
 		self.write(full, self.tpl.render("base", ctx, lang).replace("{{root}}", root).replace("{{home}}", root + prefix))
 
