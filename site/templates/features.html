@@ -1,0 +1,75 @@
+<section class="wx32-console" style="padding:2.4rem 0 2rem;">
+  <div class="wrap">
+    <div class="wx32-kicker">// SYSTEM ARCHITECTURE &amp; CAPABILITIES</div>
+    <h1 class="wx32-hero-h1" style="font-size:clamp(2.2rem,4.2vw,3.1rem);">WX-32 <span>Features</span></h1>
+    <p class="wx32-hero-sub" style="margin-bottom:0;">
+      Engineered on RadioFoundry for the Baofeng DM-32UV (HR_C7000 + FD6818 + RDA5807M), WX-32 replaces multi-mode ham/DMR stacks with a dedicated, zero-transmit NOAA Weather Radio &amp; FM broadcast receiver.
+    </p>
+  </div>
+</section>
+
+<section class="wx32-section">
+  <div class="wrap">
+    <h2>NOAA Weather Radio &amp; SAME / EAS Engine</h2>
+    <div class="wx32-bento">
+      <div class="wx32-bento-card span-6">
+        <span class="wx32-tag">AFSK Demodulator</span>
+        <h3>520.83 Baud SAME Header &amp; EOM</h3>
+        <p>Decodes NWR-SAME bursts (<code>ZCZC-ORG-EEE-PSSCCC+TTTT-JJJHHMM-LLLLLLLL-</code>) directly from FD6818 discriminator audio, displaying event type, affected counties/marine zones, expiration countdown, and automatic End-of-Message (<code>NNNN</code>) clearing.</p>
+      </div>
+      <div class="wx32-bento-card span-6">
+        <span class="wx32-tag">Goertzel DSP</span>
+        <h3>1050 Hz Warning Tone Fallback</h3>
+        <p>Continuous hardware-rate tone detector triggers an immediate Warning banner and siren even when an NWS transmitter broadcasts a 1050&nbsp;Hz attention tone without SAME headers.</p>
+      </div>
+      <div class="wx32-bento-card span-4">
+        <span class="wx32-tag">On-Device Geo DB</span>
+        <h3>U.S. County &amp; Marine Lookup</h3>
+        <p>Resolves 6-digit FIPS state/county codes and coastal/offshore marine zone codes into plain-English names directly on the radio.</p>
+      </div>
+      <div class="wx32-bento-card span-4">
+        <span class="wx32-tag">Alert Filtering</span>
+        <h3>6-County FIPS Watchlist</h3>
+        <p>Monitor nationwide alerts or lock onto up to 6 specific FIPS codes, with persistent 20-alert history, audio playback, and county alert tallies.</p>
+      </div>
+      <div class="wx32-bento-card span-4">
+        <span class="wx32-tag">RX-Only Safety</span>
+        <h3>Zero-Transmit Hardware Lock</h3>
+        <p>All RF transmit paths are disabled in firmware; pressing PTT plays a click-free 300&nbsp;Hz deny tone so the radio can never transmit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wx32-section">
+  <div class="wrap">
+    <h2>RF Scanning, Audio EQ &amp; Field Interface</h2>
+    <div class="wx32-bento">
+      <div class="wx32-bento-card span-6">
+        <span class="wx32-tag">Acoustics &amp; EQ</span>
+        <h3>WR-120 Voice EQ &amp; Bass-Boosted FM</h3>
+        <p>Custom VHF voice-clarity equalization modeled after classic desktop weather radios, paired with rich bass boost and matched volume scaling on 87.5–108&nbsp;MHz Broadcast FM.</p>
+      </div>
+      <div class="wx32-bento-card span-6">
+        <span class="wx32-tag">Tuner Architecture</span>
+        <h3>Broadcast FM + Silent WX Dual-Watch</h3>
+        <p>Listen to local FM music stations on the RDA5807M chip while WX-32 silently monitors your active NOAA weather channel in the background and breaks in automatically on any alert.</p>
+      </div>
+      <div class="wx32-bento-card span-4">
+        <span class="wx32-tag">RF Survey</span>
+        <h3>Best WX 7-Channel Finder</h3>
+        <p>One-touch sweep across 162.400–162.550&nbsp;MHz ranks local NOAA transmitters by calibrated dBm and signal quality, plus a -100 to -80&nbsp;dBm signal bar meter.</p>
+      </div>
+      <div class="wx32-bento-card span-4">
+        <span class="wx32-tag">Tactical Display</span>
+        <h3>Red Night-Vision &amp; Backlight</h3>
+        <p>One-key toggle (<code>*</code>) switches the entire UI into a low-glare red-on-black night-vision palette alongside 10–100% adjustable LCD brightness.</p>
+      </div>
+      <div class="wx32-bento-card span-4">
+        <span class="wx32-tag">WebSerial</span>
+        <h3>One-Click Browser Flashing</h3>
+        <p>Direct Chrome/Edge USB flashing, backup, and recovery without external CPS utilities, drivers, or AMBE codec files.</p>
+      </div>
+    </div>
+  </div>
+</section>

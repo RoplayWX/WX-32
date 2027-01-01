@@ -1,0 +1,36 @@
+<section class="wx32-console" style="padding:2.2rem 0 1.8rem;">
+  <div class="wrap">
+    <div class="wx32-kicker">// WEBSERIAL USB FIRMWARE PROGRAMMER</div>
+    <h1 class="wx32-hero-h1" style="font-size:clamp(2.1rem,4vw,3rem);">Install <span>WX-32 v1.3</span></h1>
+    <p class="wx32-hero-sub" style="margin-bottom:1.2rem;">
+      Flash WX-32 directly to your Baofeng DM-32UV from Chrome or Edge over your standard USB programming cable.
+      No external software, drivers, or AMBE codec files required.
+    </p>
+    <div class="wx32-bento" style="margin-top:0;">
+      <div class="wx32-bento-card span-4">
+        <span class="wx32-tag">Step 1 · Cable</span>
+        <h3>Connect USB Cable</h3>
+        <p>Plug your K-plug USB programming cable into the DM-32UV and your computer.</p>
+      </div>
+      <div class="wx32-bento-card span-4">
+        <span class="wx32-tag">Step 2 · Bootloader</span>
+        <h3>Auto or Manual Entry</h3>
+        <p>If upgrading from stock or recovery, hold <strong>PTT + SK1</strong> while turning the power knob <strong>ON</strong>.</p>
+      </div>
+      <div class="wx32-bento-card span-4">
+        <span class="wx32-tag">Step 3 · Flash</span>
+        <h3>One-Click Write</h3>
+        <p>Select <strong>Baofeng DM-32</strong> below, pick your COM port, and let the flash complete to 100%.</p>
+      </div>
+    </div>
+  </div>
+</section>
+{{{ beta }}}
+<section class="wx32-section">
+  <div class="wrap">
+    <noscript><p class="notice">{{t flash.noscript}}</p></noscript>
+    <div id="flasher" class="flasher" aria-live="polite">
+      <p class="muted">{{t flash.loading}}</p>
+    </div>
+  </div>
+</section>

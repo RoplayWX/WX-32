@@ -1,0 +1,74 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: MIT -->
+<html lang="{{ lang }}" dir="{{ dir }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }} · WX-32</title>
+<meta name="description" content="{{ description }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WX-32">
+<meta property="og:title" content="{{ title }} · WX-32">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ url }}">
+<meta property="og:locale" content="{{ og_locale }}">
+<meta property="og:image" content="{{ og_image }}">
+<meta property="og:image:width" content="{{ og_width }}">
+<meta property="og:image:height" content="{{ og_height }}">
+<meta property="og:image:alt" content="{{t site.preview_alt}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="generator" content="site/build.py {{ git }}">
+{{{ alternates }}}<link rel="icon" href="{{root}}static/img/icon.svg?v={{ assets }}" type="image/svg+xml">
+<link rel="icon" href="{{root}}static/img/icon-32.png?v={{ assets }}" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="{{root}}static/img/apple-touch-icon.png?v={{ assets }}">
+{{{ styles }}}<link rel="stylesheet" href="{{root}}static/css/tokens.css?v={{ assets }}">
+<link rel="stylesheet" href="{{root}}static/css/site.css?v={{ assets }}">
+<link rel="stylesheet" href="{{root}}static/css/wx32.css?v={{ assets }}">
+<script>try{var t=localStorage.getItem("rfoundry-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body class="page-{{ page_class }}" data-root="{{root}}" data-home="{{ home }}" data-gl-more="{{t glossary.more}}">
+<a class="skip" href="#main">{{t nav.skip}}</a>
+<header class="site-header">
+	<div class="wrap header-row">
+		<a class="brand" href="{{ home }}index.html">
+			<img src="{{root}}static/img/icon.svg?v={{ assets }}" alt="" width="28" height="28">
+			<span>WX<b style="color:#00d4ff">-32</b> <small style="font-size:.65em;color:#8ea3c2">v1.3</small></span>
+		</a>
+		<button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">{{t nav.menu}}</button>
+		<nav id="site-nav" class="site-nav" aria-label="{{t nav.label}}">{{{ nav }}}</nav>
+		<div class="header-tools">
+			{{{ languages }}}
+			<button class="theme-toggle" type="button" aria-label="{{t nav.theme}}" title="{{t nav.theme}}">◐</button>
+		</div>
+	</div>
+</header>
+<main id="main">
+{{{ content }}}
+</main>
+<footer class="site-footer" style="border-top:1px solid #1e2d47;background:#060a10;padding:2rem 0;margin-top:2rem;">
+        <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;">
+                <div>
+                        <div style="font-weight:800;font-size:1.05rem;color:#eaf2ff;letter-spacing:-0.02em;">
+                                WX<span style="color:#00d4ff;">-32</span> <span style="font-size:0.78rem;color:#8ea3c2;font-weight:600;">by RoplayWX</span>
+                        </div>
+                        <p class="small muted" style="margin:0.25rem 0 0;">
+                                Dedicated NOAA Weather Radio (SAME/EAS) &amp; FM firmware for Baofeng DM-32UV · Built on <a href="https://github.com/radiofoundry/radiofoundry" target="_blank" rel="noopener">RadioFoundry</a> (MIT License)
+                        </p>
+                </div>
+                <div style="display:flex;flex-wrap:wrap;gap:1.1rem;font-size:0.86rem;font-weight:600;">
+                        <a href="{{ home }}flash/index.html">Web Installer</a>
+                        <a href="{{ home }}features/index.html">Features</a>
+                        <a href="{{ home }}screenshots/index.html">Screenshots</a>
+                        <a href="{{ repo }}" target="_blank" rel="noopener">GitHub</a>
+                        <a href="{{ repo }}/issues" target="_blank" rel="noopener">Report Issue</a>
+                </div>
+        </div>
+        <div class="wrap" style="margin-top:1rem;padding-top:0.85rem;border-top:1px solid #131e30;display:flex;flex-wrap:wrap;justify-content:space-between;font-size:0.78rem;color:#6c82a3;">
+                <span>{{{ firmware_release }}}</span>
+                <span><a href="{{ repo }}/commit/{{ git_full }}">{{ git_stamp }}</a> · <time datetime="{{ built_iso }}">{{ built_at }}</time></span>
+        </div>
+</footer>
+<script>document.querySelector(".theme-toggle")?.addEventListener("click",function(){var d=document.documentElement;var n=d.dataset.theme==="light"?"dark":"light";d.dataset.theme=n;try{localStorage.setItem("rfoundry-theme",n)}catch(e){}});</script>
+{{{ scripts }}}
+</body>
+</html>
