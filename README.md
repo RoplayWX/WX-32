@@ -2,7 +2,7 @@
 
 **WX-32** transforms the **Baofeng DM-32UV** (HR_C7000 + FD6818 + RDA5807M) into a dedicated, zero-transmit **NOAA Weather Radio (NWR-SAME / EAS)** and **Broadcast FM** receiver—complete with authentic WR-120 audio equalization, real-time 520.83 baud AFSK & 1050 Hz tone decoding, a 6-county FIPS watchlist, and one-click browser flashing.
 
-Built by **RoplayWX** on top of [RadioFoundry](https://github.com) (MIT License).
+Built by **RoplayWX** on top of [RadioFoundry](https://github.com/RadioFoundry/RadioFoundry) (MIT License).
 
 ## Key Features
 - **520.83 Baud NWR-SAME & 1050 Hz Warning Tone Decoder:** Real-time AFSK header parsing (`ZCZC-ORG-EEE-PSSCCC+TTTT-JJJHHMM-LLLLLLLL-`), on-device U.S. county & marine FIPS lookup, automatic End-of-Message (`NNNN`) clearing, live expiration countdowns, and a continuous 1050 Hz Goertzel tone fallback detector.
@@ -23,4 +23,4 @@ Built by **RoplayWX** on top of [RadioFoundry](https://github.com) (MIT License)
 3. To enter bootloader/recovery mode manually at any time, hold **PTT + SK1** while turning the power knob **ON**.
 
 ## License & Attribution
-WX-32 is released under the **MIT License**. Built upon [RadioFoundry](https://github.com).
+WX-32 is released under the **MIT License**. Built upon [RadioFoundry](https://github.com/RadioFoundry/RadioFoundry).
