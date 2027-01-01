@@ -6,8 +6,8 @@ Built by **RoplayWX** on top of [RadioFoundry](https://github.com) (MIT License)
 
 ## Key Features
 - **520.83 Baud NWR-SAME & 1050 Hz Warning Tone Decoder:** Real-time AFSK header parsing (`ZCZC-ORG-EEE-PSSCCC+TTTT-JJJHHMM-LLLLLLLL-`), on-device U.S. county & marine FIPS lookup, automatic End-of-Message (`NNNN`) clearing, live expiration countdowns, and a continuous 1050 Hz Goertzel tone fallback detector.
-- **6-County FIPS Watchlist & Alert History:** Filter nationwide (`ALL U.S.`) or monitor up to 6 FIPS county/marine codes, with persistent 20-alert history, voice playback, and county alert tallies.
-- **WR-120 Audio EQ & Bass-Boosted Broadcast FM (87.5–108 MHz):** Custom VHF voice-clarity EQ paired with bass-boosted FM reception and silent background NOAA weather Dual-Watch break-in.
+- **6-County FIPS Watchlist & Alert History:** Filter nationwide (`ALL U.S.`) or monitor up to 6 FIPS county/marine codes, with persistent 10-alert history, and county alert tallies.
+- **WR-120 styled Audio EQ & Bass-Boosted Broadcast FM (87.5–108 MHz):** Custom VHF voice-clarity EQ paired with bass-boosted FM reception and silent background NOAA weather Dual-Watch break-in.
 - **Signal & Best WX Transmitter Finder:** 7-channel sweep (`162.400–162.550 MHz`) ranking local NWS transmitters by calibrated dBm and signal quality, plus a `-100` to `-80 dBm` live signal bar meter.
 - **Tactical Night-Vision Mode & Keypad Shortcuts:** Instant red-on-black night display (`*`), adjustable backlight brightness, alert volume override, and zero-transmit hardware lock-out (`300 Hz` PTT deny tone).
 
