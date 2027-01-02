@@ -5,11 +5,11 @@
 # WX-32 v1.3
 ### Dedicated NOAA Weather Radio (SAME / EAS) & Broadcast FM Firmware for the Baofeng DM-32UV
 
-[![Release](https://shields.io)](https://github.com/RoplayWX/WX-32/releases/tag/v1.3)
-[![Hardware](https://shields.io)](https://roplaywx.github.io/WX-32/)
-[![WebSerial](https://shields.io)](https://roplaywx.github.io/WX-32/flash/)
-[![Discord](https://shields.io)](https://discord.gg/npz2ArYmPp)
-[![License](https://shields.io)](LICENSE)
+[![Release](https://img.shields.io/badge/Release-v1.3-00e5ff?style=for-the-badge)](https://github.com/RoplayWX/WX-32/releases/tag/v1.3)
+[![Hardware](https://img.shields.io/badge/Hardware-Baofeng_DM--32UV-0f172a?style=for-the-badge)](https://roplaywx.github.io/WX-32/)
+[![WebSerial](https://img.shields.io/badge/Flasher-WebSerial_USB-00b8ff?style=for-the-badge)](https://roplaywx.github.io/WX-32/flash/)
+[![Discord](https://img.shields.io/badge/Discord-Join_Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/npz2ArYmPp)
+[![License](https://img.shields.io/badge/License-MIT-00e676?style=for-the-badge)](LICENSE)
 
 **[Launch WebSerial USB Flasher](https://roplaywx.github.io/WX-32/flash/)** · **[Official Website & Simulator](https://roplaywx.github.io/WX-32/)** · **[Join Discord Server](https://discord.gg/npz2ArYmPp)**
 

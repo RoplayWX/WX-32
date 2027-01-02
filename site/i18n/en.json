@@ -226,7 +226,7 @@
  "flash.title": "Install and Back Up",
  "flash.lead": "Install, back up and restore radio firmware over USB. Requires Chrome or Edge on a desktop computer, or Chrome on Android.",
  "flash.beta.title": "Before You Flash WX-32 v1.3",
- "flash.beta.lead": "WX-32 is dedicated NOAA Weather Radio (SAME/EAS) and FM broadcast firmware for the Baofeng DM-32UV, built on WX-32. Review these quick notes before starting.",
+ "flash.beta.lead": "WX-32 is dedicated NOAA Weather Radio (SAME/EAS) and FM broadcast firmware for the Baofeng DM-32UV, built on RadioFoundry. Review these quick notes before starting.",
  "flash.beta.risks_title": "Good to Know",
  "flash.beta.risk_stop": "If a transfer stops partway due to a loose or slow USB programming cable, simply unplug, re-enter bootloader mode, and run the flash again.",
  "flash.beta.risk_codeplug": "WX-32 replaces DMR/ham channels with a dedicated NOAA Weather Radio & FM interface. Save a backup first if you plan to return to stock firmware later.",
